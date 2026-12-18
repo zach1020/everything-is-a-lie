@@ -204,6 +204,7 @@ import EverythingIsALie.Lie.CompactSU3Characters
 import EverythingIsALie.Lie.SU3ClebschGordan
 import EverythingIsALie.Lie.CompactSpAndSOCharacters
 import EverythingIsALie.Lie.CompactSpin6SU4
+import EverythingIsALie.Lie.CompactCenterOuterAutBridge
 import EverythingIsALie.Lie.CompactSO6HaarWeylIntegration
 import EverythingIsALie.Lie.CompactSU4Characters
 import EverythingIsALie.Lie.CompactSU5Characters

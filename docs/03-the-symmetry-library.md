@@ -123,6 +123,8 @@ The 0-form symmetry can act on the 1-form charges. A normalized Postnikov cocycl
 
 When $\mathbb{Z}_2$ reverses charges in an abelian group $A$, evaluating a cocycle on three nonidentity elements gives its class in $A/2A$. For any cyclic group $\mathbb{Z}_n$ acting trivially on $A$, normalized Postnikov classes in $H^3(B\mathbb{Z}_n, A)$ are classified by the $n$-torsion subgroup $A[n]$, giving cardinality $\gcd(n, m)$ for $A = \mathbb{Z}_m$ and trivial cohomology for $A = \mathbb{Z}$. Intertwining group and coefficient isomorphisms induce a monoidal equivalence of Postnikov groupoids exactly when the pushed-forward cocycle differs from the target by a twisted coboundary.
 
+On compact Lie groups, Lean proves $Z(\mathrm{SU}(N)) \simeq \mathbb{Z}_N$ for every $N \ge 1$, proves charge conjugation is outer for $N \ge 3$ (inner on $\mathrm{SU}(2)$) and induces exact negation on $Z(\mathrm{SU}(N))$ (unique trivial 2-group class for odd $N$, two classes for even $N$, explicit nonsplit witness on $\mathrm{Spin}(6) = \mathrm{SU}(4)$), and proves parity swap on $\mathrm{Spin}(4) = \mathrm{SU}(2) \times \mathrm{SU}(2)$ is outer on $Z(\mathrm{Spin}(4)) \simeq \mathbb{Z}_2 \times \mathbb{Z}_2$ with vanishing $H^3$.
+
 ## Embeddings into $\mathrm{SU}(5)$, Pati–Salam, and $\mathrm{SO}(10)$
 
 We built explicit, injective Lie algebra homomorphisms connecting the Standard Model to its main unifying groups inside Mathlib's matrix Lie algebras:
@@ -168,6 +170,7 @@ Infinite-dimensional $p = 0$ $\mathrm{SL}(2,\mathbb{C})$ and tachyonic $\mathrm{
 | Skeletal monoidal groupoid from a normalized Postnikov cocycle and a coefficient action | [Construction](../lean/EverythingIsALie/Gauge/PostnikovMonoidalGroupoid.lean) |
 | Monoidal equivalence criterion with fixed group elements and morphism labels | [Proof](../lean/EverythingIsALie/Gauge/PostnikovMonoidalEquivalence.lean) |
 | Intertwined monoidal equivalences and complete $H^3(B\mathbb{Z}_n, A) \simeq A[n]$ classification | [Proof](../lean/EverythingIsALie/Gauge/CyclicPostnikovCohomology.lean) |
+| Compact $\mathrm{SU}(N)$ and $\mathrm{Spin}(4)$ centers, charge-conjugation/parity outer automorphisms, and 2-group cohomology bridge | [Proof](../lean/EverythingIsALie/Lie/CompactCenterOuterAutBridge.lean) |
 | Bosonic charge graphs for two cyclic factors | [Classification](../lean/EverythingIsALie/Gauge/RankTwoSymTFT.lean) |
 | Non-Abelian fusion category $\mathrm{Rep}(S_3)$ (concrete $S_3$ representations, Schur orthogonality, unitary $F$-symbols, full pentagon) | [Proof](../lean/EverythingIsALie/Gauge/RepS3FusionCategory.lean) |
 | Minimal Abelian TQFTs $\mathcal{A}^{M,p}$ (unitary $S$-matrix and condensation projectors for all $M \ge 1$; Gauss sum norm $\sqrt{M}$, stacking $\mathcal{A}^{M,p} \boxtimes \mathcal{A}^{M,-p} \simeq Z(\mathrm{Vec}_{\mathbb{Z}_M})$, and ABJ bridge for odd $M$) | [Proof](../lean/EverythingIsALie/Gauge/AbelianTQFTCondensation.lean) |
