@@ -35,6 +35,7 @@ import EverythingIsALie.Lie.LensSpace3DGeneralTwistEta
 import EverythingIsALie.Lie.LensSpace3DDedekindEta
 import EverythingIsALie.Lie.RP4PinPlusDiracEtaZ16
 import EverythingIsALie.Lie.RP2PinMinusDiracEtaZ8
+import EverythingIsALie.Lie.SmithCascadePinDiracEta
 import EverythingIsALie.Lie.CyclicClassifyingHomologyAndWu
 import EverythingIsALie.Gauge.StandardModelRigidity
 import EverythingIsALie.Gauge.ExtensionsAndRG
