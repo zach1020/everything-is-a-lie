@@ -162,6 +162,8 @@ import EverythingIsALie.Gauge.RepD8ClebschGordan6j
 import EverythingIsALie.Gauge.NonAbelianSymTFTS3
 import EverythingIsALie.Gauge.NonAbelianSymTFTD8
 import EverythingIsALie.Gauge.NonAbelianSymTFTD8Lagrangian
+import EverythingIsALie.Gauge.KramersWannierAlgebra
+import EverythingIsALie.Gauge.KramersWannierNonInvertible
 import EverythingIsALie.Gauge.RankTwoSymTFT
 import EverythingIsALie.Gauge.RankTwoSymTFTLagrangian
 import EverythingIsALie.Gauge.RankTwoSymTFTComposite
