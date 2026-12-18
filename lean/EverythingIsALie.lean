@@ -81,6 +81,7 @@ import EverythingIsALie.Bridge.LatticeSUND4StrongCoupling
 import EverythingIsALie.Bridge.LatticeSUND4TransferGap
 import EverythingIsALie.Bridge.LatticeZ2TemporalTransfer
 import EverythingIsALie.Bridge.LatticeSU2TemporalTransfer
+import EverythingIsALie.Bridge.LatticeZ2SpatialCouplingGap
 import EverythingIsALie.Foundations.Parameter
 import EverythingIsALie.Foundations.ParameterBridge
 import EverythingIsALie.Foundations.CorePhysicsParameters

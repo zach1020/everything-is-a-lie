@@ -103,6 +103,8 @@ Already proved and reusable: parameter and prediction counts for every model in 
 
   For ℤ₂ with temporal plaquettes only, the transfer operator contracts mean-zero observables by at most tanh β, independently of the number of spatial links. The bound also holds for gauge-invariant observables, and a square Wilson loop has eigenvalue (tanh β)⁴. For non-Abelian SU(2) with temporal plaquettes only and Haar measure, Lean diagonalizes the transfer operator on all product spin characters with Bessel-ratio eigenvalues λₙ(β) = b_{n+1}(β)/b₁(β), proves the volume-uniform bound max(λ₁(β), λ₂(β)) < 1 for every β > 0 on all nonconstant product-character sectors, preserves residual 3D gauge invariance, and proves exact eigenvalue λ₁(β)⁴ on gauge-invariant 4-link square Wilson loops.
 
+  For coupled 4D ℤ₂ lattice gauge theory at nonzero isotropic coupling β > 0 (both spatial and temporal plaquettes, 2²² tanh β < 1), Lean proves via a duplicate-lattice switching bijection and Klarner–Peierls cluster bounds that connected temporal plaquette–plaquette correlations decay exponentially with a volume-uniform mass-gap lower bound m(β) = −log(2²² tanh β) > 0 independent of all four box dimensions, verified against the exact nonzero coupled 3-cube correlator.
+
 ## Rules for all of this
 
 - **Count on the output side.** Parameters and predictions are always counted by what a theory lets you see, using [the definition in Lean](lean/EverythingIsALie/Foundations/Parameter.lean). Tested and future predictions are reported separately.
