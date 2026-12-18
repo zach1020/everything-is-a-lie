@@ -55,6 +55,8 @@ Only after that come the full scattering no-go theorems (Coleman–Mandula, Haag
 
 ## Step 4: The Occam's-razor compiler
 
+Compiler development is on hold while work advances Step 5.
+
 **The question it answers:** does any model built from Lie-algebra symmetries predict instrument readings better than treating every reading as a free number? The compiler answers this for every consistent Lie model up to a chosen size. It scores models only on measurements with error bars.
 
 It has four parts, joined by one contract.

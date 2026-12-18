@@ -6,7 +6,7 @@ This file is for anyone who changes this repository, whether a person or an AI a
 
 We are building **the machine-checked reference for the symmetry layer of four-dimensional physics**, plus a fair way to count how many genuine predictions a model makes. [ROADMAP.md](ROADMAP.md) gives the steps, in order. Work that does not move one of those steps forward does not belong here.
 
-**The current priority is Step 4 of the roadmap, the Occam's-razor compiler.** New work moves one of its parts forward, in the order the roadmap gives. Work on other steps waits unless it fixes an item in [REVIEW.md](REVIEW.md).
+**The current priority is Step 5 of the roadmap.** Work advances generalized symmetries, topology, and lattice gauge theory. The Occam's-razor compiler is on hold. Review items in [REVIEW.md](REVIEW.md) take priority.
 
 Success means other people use it: contributions accepted into Mathlib, and physicists who agree that our statements say what they claim. Line counts and theorem counts are not progress.
 
