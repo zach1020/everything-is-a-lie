@@ -115,7 +115,16 @@ theorem relabel_monoidal_iff :
     obtain ⟨η, hη, hδ⟩ := (isTwistedCoboundary_iff_exists_normalized_primitive ρ hnorm).mp h
     exact ⟨(relabelCoreMonoidal β γ η hη hδ).toMonoidal⟩
 
-/-- For the negation action, the marked monoidal equivalences are detected by parity. -/
+/-- For the negation action, the marked monoidal equivalences between cocycle
+representatives are detected by their classes in `A / 2A`. -/
+theorem z2_negation_relabel_monoidal_iff_quotient (a b : A) :
+    Nonempty (relabel (z2NegationPostnikovOn a) (z2NegationPostnikovOn b)).Monoidal ↔
+      QuotientAddGroup.mk' (coefficientDoubles A) a = QuotientAddGroup.mk' (coefficientDoubles A) b := by
+  rw [relabel_monoidal_iff, z2_negation_same_quotient_class_iff]
+  simp only [z2NegationPostnikovOn_eval]
+
+/-- For the negation action on four-element coefficients, the marked monoidal
+equivalences are detected by parity. -/
 theorem z2_negation_relabel_monoidal_iff (a b : ZMod 4) :
     Nonempty (relabel (z2NegationPostnikov a) (z2NegationPostnikov b)).Monoidal ↔
       z4ReduceModTwo a = z4ReduceModTwo b := by

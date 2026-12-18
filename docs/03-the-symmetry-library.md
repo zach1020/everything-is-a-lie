@@ -115,7 +115,9 @@ Beyond 1-form center symmetries, we proved discrete 2-groups with explicit group
 
 For two cyclic factors, Lean proves there are exactly $N$ bosonic subgroups that assign one magnetic charge to each electric charge. Each is a graph $(e_1,e_2) \mapsto (a e_2,-a e_1)$ for a unique $a \in \mathbb{Z}_N$. Each graph has $N^2$ elements with unit spin and mutual braiding phases.
 
-The 0-form symmetry can act on the 1-form charges. A normalized Postnikov cocycle specifies how three symmetry operations associate. Lean constructs the monoidal groupoid of these operations, with a tensor inverse for each object. A coboundary changes the cocycle while preserving the groupoid up to monoidal equivalence. Conversely, a monoidal equivalence fixing the group elements and all morphism labels forces the difference to be a coboundary. For $\mathbb{Z}_2$ reversing $\mathbb{Z}_4$ charges, parity gives two classes under these equivalences.
+The 0-form symmetry can act on the 1-form charges. A normalized Postnikov cocycle specifies how three symmetry operations associate. Lean constructs the monoidal groupoid of these operations, with a tensor inverse for each object. A coboundary changes the cocycle while preserving the groupoid up to monoidal equivalence. Conversely, a monoidal equivalence fixing the group elements and all morphism labels forces the difference to be a coboundary.
+
+When $\mathbb{Z}_2$ reverses charges in an abelian group $A$, evaluating a cocycle on three nonidentity elements gives its class in $A/2A$. This quotient identifies charges whose difference is twice another charge. For odd-order cyclic groups all charges are doubles, so there is one class. With integer coefficients, the value one gives a nontrivial class.
 
 ## Embeddings into $\mathrm{SU}(5)$, Pati–Salam, and $\mathrm{SO}(10)$
 
@@ -158,7 +160,7 @@ Infinite-dimensional $p = 0$ $\mathrm{SL}(2,\mathbb{C})$ and tachyonic $\mathrm{
 
 | Result | Lean file |
 | --- | --- |
-| Two Postnikov classes for $\mathbb{Z}_2$ acting by negation on $\mathbb{Z}_4$ | [Proof](../lean/EverythingIsALie/Gauge/TwistedTwoGroup.lean) |
+| Postnikov classes for $\mathbb{Z}_2$ acting by negation on any abelian group | [Proof](../lean/EverythingIsALie/Gauge/TwistedTwoGroup.lean) |
 | Skeletal monoidal groupoid from a normalized Postnikov cocycle and a coefficient action | [Construction](../lean/EverythingIsALie/Gauge/PostnikovMonoidalGroupoid.lean) |
 | Monoidal equivalence criterion with fixed group elements and morphism labels | [Proof](../lean/EverythingIsALie/Gauge/PostnikovMonoidalEquivalence.lean) |
 | Bosonic charge graphs for two cyclic factors | [Classification](../lean/EverythingIsALie/Gauge/RankTwoSymTFT.lean) |
