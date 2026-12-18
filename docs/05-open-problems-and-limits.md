@@ -41,11 +41,14 @@ For a 0-form $\mathbb{Z}_2$ symmetry that reverses $\mathbb{Z}_4$ 1-form charges
 
 For homogeneous five-dimensional lens spaces, Lean computes the Abel limit of the difference between positive and negative Dirac multiplicities. The limit is the sum of the nonidentity equivariant terms divided by the cyclic order. At order three the canonical phase with twist exponent one gives $-2/9$.
 
+At zero spatial plaquette coupling, the $\mathbb{Z}_2$ transfer operator reduces the norm of mean-zero observables by a factor at most $\tanh\beta$ for nonnegative temporal coupling $\beta$. The bound is independent of the number of links and applies to observables invariant under the residual gauge transformations. The uniform bound at nonzero spatial coupling remains open.
+
 ## Where to check
 
 | Topic | File |
 | --- | --- |
 | Full project roadmap and milestones | [`ROADMAP.md`](../ROADMAP.md) |
+| Volume-uniform contraction for the temporal-plaquette $\mathbb{Z}_2$ model | [Proof](../lean/EverythingIsALie/Bridge/LatticeZ2TemporalTransfer.lean) |
 | Abel limit for homogeneous five-dimensional lens spaces of arbitrary cyclic order | [Proof](../lean/EverythingIsALie/Lie/HomogeneousLensSpace5DEta.lean) |
 | Encoded 5D Spin-bordism table and first-principles 5D ($\mathbb{R}\mathbb{P}^5$, $L_5(4)$), 4D ($\mathbb{R}\mathbb{P}^4$ $\mathrm{Pin}^+$), and 3D ($L(m; 1)$) Dirac $\eta$-invariants | [`SpinBordismAnomalies.lean`](../lean/EverythingIsALie/Lie/SpinBordismAnomalies.lean), [`LensSpaceDiracEtaZ16.lean`](../lean/EverythingIsALie/Lie/LensSpaceDiracEtaZ16.lean), [`RP4PinPlusDiracEtaZ16.lean`](../lean/EverythingIsALie/Lie/RP4PinPlusDiracEtaZ16.lean), [`LensSpace3DDiracEta.lean`](../lean/EverythingIsALie/Lie/LensSpace3DDiracEta.lean) |
 | First-principles anomaly safety for classical and exceptional simple Lie algebras | [`MathlibClassicalAndG2AnomalyMaster.lean`](../lean/EverythingIsALie/Lie/MathlibClassicalAndG2AnomalyMaster.lean), [`ExceptionalF4.lean`](../lean/EverythingIsALie/Lie/ExceptionalF4.lean), [`ExceptionalE8E7E6.lean`](../lean/EverythingIsALie/Lie/ExceptionalE8E7E6.lean) |
