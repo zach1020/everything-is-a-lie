@@ -272,6 +272,9 @@ import EverythingIsALie.Lie.CompactSOEvenConjugacyAndDensity
 import EverythingIsALie.Lie.CompactSOEvenHaarWeylIntegration
 import EverythingIsALie.Lie.CompactPSOEvenHaarWeylIntegration
 import EverythingIsALie.Lie.CompactSpinGroupClifford
+import EverythingIsALie.Lie.CompactSpinHaarMeasure
+import EverythingIsALie.Lie.CompactSpinSpinorReps
+import EverythingIsALie.Lie.CompactSpinHaarWeylIntegration
 import EverythingIsALie.Lie.CompactClassicalGeneralWeyl
 import EverythingIsALie.Lie.CompactG2Characters
 import EverythingIsALie.Lie.CompactG2OctonionGroup
