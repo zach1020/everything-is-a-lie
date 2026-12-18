@@ -280,6 +280,8 @@ import EverythingIsALie.Lie.CompactG2Characters
 import EverythingIsALie.Lie.CompactG2OctonionGroup
 import EverythingIsALie.Lie.CompactE6WeylGroup
 import EverythingIsALie.Lie.CompactE6TorusOrthogonality
+import EverythingIsALie.Lie.CompactE7WeylGroup
+import EverythingIsALie.Lie.CompactE7TorusOrthogonality
 import EverythingIsALie.Lie.CompactRootSystemWeyl
 import EverythingIsALie.Spacetime.WignerRepresentations
 import EverythingIsALie.Spacetime.LorentzSL2CSpinorBridge
