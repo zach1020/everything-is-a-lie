@@ -89,6 +89,8 @@ import EverythingIsALie.Bridge.LatticeSU2BesselCoefficients
 import EverythingIsALie.Bridge.LatticeSU2CharacterExpansion
 import EverythingIsALie.Bridge.LatticeZ2SpatialCouplingGap
 import EverythingIsALie.Bridge.PolymerClusterExpansion
+import EverythingIsALie.Bridge.LatticeZ2D4Polymer
+import EverythingIsALie.Bridge.LatticeZ2D4ThermodynamicAreaLaw
 import EverythingIsALie.Foundations.Parameter
 import EverythingIsALie.Foundations.ParameterBridge
 import EverythingIsALie.Foundations.CorePhysicsParameters
