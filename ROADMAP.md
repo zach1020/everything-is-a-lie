@@ -85,7 +85,7 @@ Already proved and reusable: parameter and prediction counts for every model in 
 ## Step 5: Longer term
 - **Generalized symmetries (1-form, discrete 2-group, Tambara–Yamagami, finite Abelian SymTFT, and minimal Abelian TQFT condensation proved; full 4D ABJ defects & general non-Abelian categorical open).** Proved: AST SU(N) 1-form lattices (σ₁(N)), matter screening, SM ℤ₆/Γ electric and U(1) magnetic 1-form symmetries, discrete 2-group Postnikov 3-cocycles (H³(Bℤ₂, ℤ₂) ≠ 0), Tambara–Yamagami TY(A, χ, ε) fusion categories with full pentagon equations, and finite Abelian SymTFT Z(Vec_{ℤ_N}) bosonic Lagrangian algebras (exact count d(N), electric–magnetic duality (e, m) ↦ (m, e)). Encoded: invertibility arithmetic for rational axial rotations under abelian ABJ anomalies. Full 4D ABJ defect constructions, continuous, and general non-Abelian categorical symmetries remain open.
 
-  For minimal Abelian TQFTs 𝒜^{M,p} with gcd(|p|, M) = 1, Lean proves unitary modular S-matrices, quadratic Gauss sum norm √M, braided stacking equivalence 𝒜^{M,p} ⊠ 𝒜^{M,−p} ≃ Z(Vec_{ℤ_M}), idempotent condensation projectors, and the odd-order ABJ defect bridge.
+  For minimal Abelian TQFTs 𝒜^{M,p} with gcd(|p|, M) = 1, Lean proves unitary modular S-matrices and idempotent condensation projectors for every M ≥ 1, and for odd M proves the quadratic Gauss sum norm √M, braided stacking equivalence 𝒜^{M,p} ⊠ 𝒜^{M,−p} ≃ Z(Vec_{ℤ_M}), and the odd-order ABJ defect bridge.
 
   For the non-Abelian fusion category Rep(S₃), Lean constructs the concrete real representations of S₃, proves Schur character orthogonality and the fusion ring (1, ε, ρ with ρ ⊗ ρ = 1 ⊕ ε ⊕ ρ), builds explicit real orthogonal F-symbols, and verifies every pentagon coherence equation across all 3⁹ labellings.
 
