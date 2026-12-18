@@ -139,6 +139,7 @@ import EverythingIsALie.Foundations.CosmologyAndLabNeutrinoBounds
 import EverythingIsALie.Foundations.CosmologyOccamRun
 import EverythingIsALie.Gauge.GeneralizedTwoGroupAndNonInvertible
 import EverythingIsALie.Gauge.AbelianTQFTCondensation
+import EverythingIsALie.Gauge.RepS3FusionCategory
 import EverythingIsALie.Gauge.RankTwoSymTFT
 import EverythingIsALie.Gauge.RankTwoSymTFTLagrangian
 import EverythingIsALie.Gauge.TwistedTwoGroup

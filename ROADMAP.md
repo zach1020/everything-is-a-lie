@@ -87,6 +87,8 @@ Already proved and reusable: parameter and prediction counts for every model in 
 
   For minimal Abelian TQFTs 𝒜^{M,p} with gcd(|p|, M) = 1, Lean proves unitary modular S-matrices, quadratic Gauss sum norm √M, braided stacking equivalence 𝒜^{M,p} ⊠ 𝒜^{M,−p} ≃ Z(Vec_{ℤ_M}), idempotent condensation projectors, and the odd-order ABJ defect bridge.
 
+  For the non-Abelian fusion category Rep(S₃), Lean constructs the concrete real representations of S₃, proves Schur character orthogonality and the fusion ring (1, ε, ρ with ρ ⊗ ρ = 1 ⊕ ε ⊕ ρ), builds explicit real orthogonal F-symbols, and verifies every pentagon coherence equation across all 3⁹ labellings.
+
   Each normalized Postnikov cocycle with an action on the coefficients gives a skeletal monoidal groupoid in Lean. Every object has a tensor inverse. Two such groupoids with the same action are monoidally equivalent by a functor that fixes the group elements and morphism labels exactly when the cocycles differ by a coboundary. For ℤ₂ acting by negation on any abelian group A, the classes are indexed by A/2A, the quotient by all doubles. Odd-order cyclic coefficients give one class. For ℤ₄, parity distinguishes the two classes.
 
   For two cyclic charge factors ℤₙ × ℤₙ, Lean classifies the bosonic subgroups whose projection onto the electric charges is bijective (exactly N for every N ≥ 1). For prime order p, Lean classifies all bosonic Lagrangian subgroups of order p² into one pure magnetic subgroup, p + 1 rank-one mixed subgroups, and p transverse graphs, giving 2p + 2 in total (6 for ℤ₂ × ℤ₂) together with electric–magnetic duality.
