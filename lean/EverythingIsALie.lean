@@ -258,6 +258,7 @@ import EverythingIsALie.Lie.CompactSOEvenJacobiTrudi
 import EverythingIsALie.Lie.CompactSOEvenConjugacyAndDensity
 import EverythingIsALie.Lie.CompactSOEvenHaarWeylIntegration
 import EverythingIsALie.Lie.CompactPSOEvenHaarWeylIntegration
+import EverythingIsALie.Lie.CompactSpinGroupClifford
 import EverythingIsALie.Lie.CompactClassicalGeneralWeyl
 import EverythingIsALie.Lie.CompactG2Characters
 import EverythingIsALie.Lie.CompactRootSystemWeyl
