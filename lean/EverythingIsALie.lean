@@ -137,6 +137,7 @@ import EverythingIsALie.Foundations.ThreeGenOccamBenchmark
 import EverythingIsALie.Foundations.CosmologyAndLabNeutrinoBounds
 import EverythingIsALie.Foundations.CosmologyOccamRun
 import EverythingIsALie.Gauge.GeneralizedTwoGroupAndNonInvertible
+import EverythingIsALie.Gauge.RankTwoSymTFT
 import EverythingIsALie.Gauge.TwistedTwoGroup
 import EverythingIsALie.Gauge.PostnikovMonoidalGroupoid
 import EverythingIsALie.Gauge.PostnikovMonoidalEquivalence
