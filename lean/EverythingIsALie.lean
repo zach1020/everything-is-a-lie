@@ -28,6 +28,7 @@ import EverythingIsALie.Lie.IsKillingAutInvariance
 import EverythingIsALie.Lie.SpinBordismAnomalies
 import EverythingIsALie.Lie.LensSpaceDiracEtaZ16
 import EverythingIsALie.Lie.HomogeneousLensSpace5DEta
+import EverythingIsALie.Lie.HomogeneousLensSpace5DClosedForm
 import EverythingIsALie.Lie.LensSpace3DDiracEta
 import EverythingIsALie.Lie.RP4PinPlusDiracEtaZ16
 import EverythingIsALie.Gauge.StandardModelRigidity
