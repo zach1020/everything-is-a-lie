@@ -31,6 +31,7 @@ import EverythingIsALie.Lie.HomogeneousLensSpace5DEta
 import EverythingIsALie.Lie.HomogeneousLensSpace5DClosedForm
 import EverythingIsALie.Lie.LensSpace3DDiracEta
 import EverythingIsALie.Lie.RP4PinPlusDiracEtaZ16
+import EverythingIsALie.Lie.RP2PinMinusDiracEtaZ8
 import EverythingIsALie.Gauge.StandardModelRigidity
 import EverythingIsALie.Gauge.ExtensionsAndRG
 import EverythingIsALie.Gauge.MachacekVaughnRG
