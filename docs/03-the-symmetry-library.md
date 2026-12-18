@@ -119,7 +119,7 @@ For two cyclic factors, Lean proves there are exactly $N$ bosonic subgroups that
 
 The 0-form symmetry can act on the 1-form charges. A normalized Postnikov cocycle specifies how three symmetry operations associate. Lean constructs the monoidal groupoid of these operations, with a tensor inverse for each object. A coboundary changes the cocycle while preserving the groupoid up to monoidal equivalence. Conversely, a monoidal equivalence fixing the group elements and all morphism labels forces the difference to be a coboundary.
 
-When $\mathbb{Z}_2$ reverses charges in an abelian group $A$, evaluating a cocycle on three nonidentity elements gives its class in $A/2A$. This quotient identifies charges whose difference is twice another charge. For odd-order cyclic groups all charges are doubles, so there is one class. With integer coefficients, the value one gives a nontrivial class.
+When $\mathbb{Z}_2$ reverses charges in an abelian group $A$, evaluating a cocycle on three nonidentity elements gives its class in $A/2A$. For any cyclic group $\mathbb{Z}_n$ acting trivially on $A$, normalized Postnikov classes in $H^3(B\mathbb{Z}_n, A)$ are classified by the $n$-torsion subgroup $A[n]$, giving cardinality $\gcd(n, m)$ for $A = \mathbb{Z}_m$ and trivial cohomology for $A = \mathbb{Z}$. Intertwining group and coefficient isomorphisms induce a monoidal equivalence of Postnikov groupoids exactly when the pushed-forward cocycle differs from the target by a twisted coboundary.
 
 ## Embeddings into $\mathrm{SU}(5)$, Pati–Salam, and $\mathrm{SO}(10)$
 
@@ -165,6 +165,7 @@ Infinite-dimensional $p = 0$ $\mathrm{SL}(2,\mathbb{C})$ and tachyonic $\mathrm{
 | Postnikov classes for $\mathbb{Z}_2$ acting by negation on any abelian group | [Proof](../lean/EverythingIsALie/Gauge/TwistedTwoGroup.lean) |
 | Skeletal monoidal groupoid from a normalized Postnikov cocycle and a coefficient action | [Construction](../lean/EverythingIsALie/Gauge/PostnikovMonoidalGroupoid.lean) |
 | Monoidal equivalence criterion with fixed group elements and morphism labels | [Proof](../lean/EverythingIsALie/Gauge/PostnikovMonoidalEquivalence.lean) |
+| Intertwined monoidal equivalences and complete $H^3(B\mathbb{Z}_n, A) \simeq A[n]$ classification | [Proof](../lean/EverythingIsALie/Gauge/CyclicPostnikovCohomology.lean) |
 | Bosonic charge graphs for two cyclic factors | [Classification](../lean/EverythingIsALie/Gauge/RankTwoSymTFT.lean) |
 | Non-Abelian fusion category $\mathrm{Rep}(S_3)$ (concrete $S_3$ representations, Schur orthogonality, unitary $F$-symbols, full pentagon) | [Proof](../lean/EverythingIsALie/Gauge/RepS3FusionCategory.lean) |
 | Minimal Abelian TQFTs $\mathcal{A}^{M,p}$ (unitary $S$-matrix, Gauss sum norm $\sqrt{M}$, stacking $\mathcal{A}^{M,p} \boxtimes \mathcal{A}^{M,-p} \simeq Z(\mathrm{Vec}_{\mathbb{Z}_M})$, condensation projectors, and odd-order ABJ bridge) | [Proof](../lean/EverythingIsALie/Gauge/AbelianTQFTCondensation.lean) |

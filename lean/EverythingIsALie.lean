@@ -146,6 +146,7 @@ import EverythingIsALie.Gauge.RankTwoSymTFTLagrangian
 import EverythingIsALie.Gauge.TwistedTwoGroup
 import EverythingIsALie.Gauge.PostnikovMonoidalGroupoid
 import EverythingIsALie.Gauge.PostnikovMonoidalEquivalence
+import EverythingIsALie.Gauge.CyclicPostnikovCohomology
 import EverythingIsALie.Gauge.CertifiedAnomalyEnumerator
 import EverythingIsALie.Spacetime.WignerOrbits
 import EverythingIsALie.Lie.ExceptionalF4
