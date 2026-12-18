@@ -27,6 +27,7 @@ import EverythingIsALie.Lie.WeylCompleteReducibility
 import EverythingIsALie.Lie.IsKillingAutInvariance
 import EverythingIsALie.Lie.SpinBordismAnomalies
 import EverythingIsALie.Lie.LensSpaceDiracEtaZ16
+import EverythingIsALie.Lie.HomogeneousLensSpace5DEta
 import EverythingIsALie.Lie.LensSpace3DDiracEta
 import EverythingIsALie.Lie.RP4PinPlusDiracEtaZ16
 import EverythingIsALie.Gauge.StandardModelRigidity
@@ -135,8 +136,8 @@ import EverythingIsALie.Foundations.ThreeGenOccamBenchmark
 import EverythingIsALie.Foundations.CosmologyAndLabNeutrinoBounds
 import EverythingIsALie.Foundations.CosmologyOccamRun
 import EverythingIsALie.Gauge.GeneralizedTwoGroupAndNonInvertible
-import EverythingIsALie.Gauge.CertifiedAnomalyEnumerator
 import EverythingIsALie.Gauge.TwistedTwoGroup
+import EverythingIsALie.Gauge.CertifiedAnomalyEnumerator
 import EverythingIsALie.Spacetime.WignerOrbits
 import EverythingIsALie.Lie.ExceptionalF4
 import EverythingIsALie.Lie.HighestWeight
