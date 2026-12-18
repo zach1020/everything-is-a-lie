@@ -149,6 +149,7 @@ import EverythingIsALie.Foundations.CosmologyAndLabNeutrinoBounds
 import EverythingIsALie.Foundations.CosmologyOccamRun
 import EverythingIsALie.Gauge.GeneralizedTwoGroupAndNonInvertible
 import EverythingIsALie.Gauge.AbelianTQFTCondensation
+import EverythingIsALie.Gauge.EvenOrderAbelianTQFT
 import EverythingIsALie.Gauge.RepS3FusionCategory
 import EverythingIsALie.Gauge.RepS3IntertwinerBridge
 import EverythingIsALie.Gauge.RepD8TamYamBridge
