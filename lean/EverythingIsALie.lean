@@ -159,6 +159,8 @@ import EverythingIsALie.Gauge.RepS3IntertwinerBridge
 import EverythingIsALie.Gauge.RepD8TamYamBridge
 import EverythingIsALie.Gauge.RepD8ClebschGordan6j
 import EverythingIsALie.Gauge.NonAbelianSymTFTS3
+import EverythingIsALie.Gauge.NonAbelianSymTFTD8
+import EverythingIsALie.Gauge.NonAbelianSymTFTD8Lagrangian
 import EverythingIsALie.Gauge.RankTwoSymTFT
 import EverythingIsALie.Gauge.RankTwoSymTFTLagrangian
 import EverythingIsALie.Gauge.RankTwoSymTFTComposite
