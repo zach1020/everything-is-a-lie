@@ -159,6 +159,8 @@ import EverythingIsALie.Gauge.RepD8ClebschGordan6j
 import EverythingIsALie.Gauge.NonAbelianSymTFTS3
 import EverythingIsALie.Gauge.RankTwoSymTFT
 import EverythingIsALie.Gauge.RankTwoSymTFTLagrangian
+import EverythingIsALie.Gauge.RankTwoSymTFTComposite
+import EverythingIsALie.Gauge.RankTwoSymTFTOrderFour
 import EverythingIsALie.Gauge.TwistedTwoGroup
 import EverythingIsALie.Gauge.PostnikovMonoidalGroupoid
 import EverythingIsALie.Gauge.PostnikovMonoidalEquivalence
