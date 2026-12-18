@@ -17,7 +17,7 @@ Constructs the fusion category `Rep(S₃)` concretely from `S₃ = Equiv.Perm (F
    `trivRep`, `signRep`, and `stdRep` (on the zero-sum hyperplane `{v : Fin 3 → ℝ | v 0 + v 1 + v 2 = 0}`
    in the basis `e₁ = (1, -1, 0)`, `e₂ = (0, 1, -1)` with entries in `{-1, 0, 1}`), faithfulness
    and non-commutativity of `stdRep`, Schur character orthogonality, exact character-ring
-   correspondence with `fusionCoeff`, and the fiber-functor identity `repChar a 1 = qDim a`.
+   correspondence with `fusionCoeff`, and the dimension identity `repChar a 1 = qDim a`.
 3. **Unitary `F`-Symbols and Pentagon Theorem:** Explicit real orthogonal `F`-symbols `fSymbol`
    with admissibility support, triangle normalization, row and column orthogonality, and the full
    pentagon identity across all `3⁹` index tuples.
@@ -242,7 +242,7 @@ private lemma repChar_eq_intCast (a : RepS3Obj) (g : Equiv.Perm (Fin 3)) :
   | std =>
     simp [repChar, repCharInt, stdRep, Matrix.trace, Matrix.diag, Fin.sum_univ_two]
 
-/-- Fiber-functor dimension identity: evaluating each character at `1 ∈ S₃` recovers `qDim`. -/
+/-- Representation dimension identity: evaluating each character at `1 ∈ S₃` recovers `qDim`. -/
 theorem repChar_one (a : RepS3Obj) : repChar a 1 = (qDim a : ℝ) := by
   rw [repChar_eq_intCast]
   have hint : repCharInt a 1 = (qDim a : ℤ) := by
