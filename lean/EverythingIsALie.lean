@@ -261,6 +261,8 @@ import EverythingIsALie.Lie.CompactPSOEvenHaarWeylIntegration
 import EverythingIsALie.Lie.CompactSpinGroupClifford
 import EverythingIsALie.Lie.CompactClassicalGeneralWeyl
 import EverythingIsALie.Lie.CompactG2Characters
+import EverythingIsALie.Lie.CompactE6WeylGroup
+import EverythingIsALie.Lie.CompactE6TorusOrthogonality
 import EverythingIsALie.Lie.CompactRootSystemWeyl
 import EverythingIsALie.Spacetime.WignerRepresentations
 import EverythingIsALie.Spacetime.LorentzSL2CSpinorBridge
