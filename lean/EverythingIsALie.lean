@@ -146,6 +146,7 @@ import EverythingIsALie.Gauge.AbelianTQFTCondensation
 import EverythingIsALie.Gauge.RepS3FusionCategory
 import EverythingIsALie.Gauge.RepD8TamYamBridge
 import EverythingIsALie.Gauge.RepD8ClebschGordan6j
+import EverythingIsALie.Gauge.NonAbelianSymTFTS3
 import EverythingIsALie.Gauge.RankTwoSymTFT
 import EverythingIsALie.Gauge.RankTwoSymTFTLagrangian
 import EverythingIsALie.Gauge.TwistedTwoGroup
