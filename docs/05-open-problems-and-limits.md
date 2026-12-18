@@ -39,7 +39,7 @@ The long-term goal is a machine-checked reference for the symmetry layer of four
 
 For a 0-form $\mathbb{Z}_2$ symmetry that reverses $\mathbb{Z}_4$ 1-form charges, the two Postnikov classes follow from the cocycle equations with that action.
 
-For homogeneous five-dimensional lens spaces, Lean computes the Abel limit of the difference between positive and negative Dirac multiplicities. For each cyclic order $m \ge 2$, the limit is the average of the nonidentity rotation terms with the compatible phase twist.
+For homogeneous five-dimensional lens spaces, Lean computes the Abel limit of the difference between positive and negative Dirac multiplicities. The limit is the sum of the nonidentity equivariant terms divided by the cyclic order. At order three the canonical phase with twist exponent one gives $-2/9$.
 
 ## Where to check
 

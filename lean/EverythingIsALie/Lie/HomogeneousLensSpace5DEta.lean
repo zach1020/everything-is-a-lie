@@ -141,4 +141,67 @@ theorem homogeneousLensSpace5D_rp5_abel_limit :
     norm_num [Complex.I_sq, Complex.I_mul_I]
   simpa only [Nat.cast_ofNat, hvalue] using hlim
 
+private theorem eqAsymTerm_at_one {z u : ℂ} (hz : z ≠ 0) (hd : z⁻¹ - z ≠ 0) :
+    eqAsymTerm z u 1 = -2 * u / (z⁻¹ - z) ^ 3 := by
+  have hprod : (1 - z ^ 2) * (1 - z⁻¹ ^ 2) = -(z⁻¹ - z) ^ 2 := by
+    field_simp
+    ring
+  simp only [eqAsymTerm, Complex.ofReal_one, one_mul]
+  rw [← mul_pow, hprod, show (-((z⁻¹ - z) ^ 2)) ^ 3 = -((z⁻¹ - z) ^ 6) by ring]
+  apply (div_eq_div_iff (neg_ne_zero.mpr (pow_ne_zero 6 hd)) (pow_ne_zero 3 hd)).2
+  ring
+
+/-- The homogeneous order-three quotient has Abel limit `-2/9` for the canonical phase. -/
+theorem homogeneousLensSpace5D_order_three_abel_limit :
+    let ζ := homogeneousLensSpace5DHalfAngle 3
+    Tendsto (homogeneousLensSpace5DAbelSeries (ζ := ζ) (Complex.exp_ne_zero _) ζ)
+      (𝓝[<] (1 : ℝ)) (𝓝 (-(2 / 9 : ℂ))) := by
+  let ζ := homogeneousLensSpace5DHalfAngle 3
+  have hζ0 : ζ ≠ 0 := Complex.exp_ne_zero _
+  obtain ⟨hnorm, hζ3, -, hprimitive⟩ := homogeneousLensSpace5D_canonical_phases
+    (m := 3) (q := 1) (by omega) (by decide)
+  change ‖ζ‖ = 1 at hnorm
+  change ζ ^ 3 = -1 at hζ3
+  change IsPrimitiveRoot (ζ ^ 2) 3 at hprimitive
+  have hζ2 : ζ ^ 2 ≠ 1 := by
+    simpa only [pow_one] using hprimitive.pow_ne_one_of_pos_of_lt (l := 1) (by omega) (by omega)
+  have hsum : ζ + 1 ≠ 0 := by
+    intro h
+    have hneg : ζ = -1 := by linear_combination h
+    exact hζ2 (by rw [hneg]; norm_num)
+  have hrel : ζ ^ 2 = ζ - 1 := by
+    have hfact : (ζ + 1) * (ζ ^ 2 - ζ + 1) = 0 := calc
+      _ = ζ ^ 3 + 1 := by ring
+      _ = 0 := by simp [hζ3]
+    have h := (mul_eq_zero.mp hfact).resolve_left hsum
+    linear_combination h
+  have hinv : ζ⁻¹ = 1 - ζ := by
+    apply mul_left_cancel₀ hζ0
+    rw [mul_inv_cancel₀ hζ0]
+    linear_combination hrel
+  have hinv2 : (ζ ^ 2)⁻¹ = -ζ := by
+    rw [← inv_pow, hinv]
+    linear_combination hrel
+  let d : ℂ := 1 - 2 * ζ
+  have hd1 : ζ⁻¹ - ζ = d := by rw [hinv]; dsimp [d]; ring
+  have hd2 : (ζ ^ 2)⁻¹ - ζ ^ 2 = d := by rw [hinv2, hrel]; dsimp [d]; ring
+  have hd_sq : d ^ 2 = -3 := by
+    dsimp [d]
+    linear_combination 4 * hrel
+  have hd : d ≠ 0 := by
+    intro h
+    rw [h] at hd_sq
+    norm_num at hd_sq
+  have hval : (3 : ℂ)⁻¹ * ∑ j ∈ Finset.Ico 1 3, eqAsymTerm (ζ ^ j) (ζ ^ j) 1 =
+      -(2 / 9 : ℂ) := by
+    rw [show Finset.Ico 1 3 = {1, 2} by decide, Finset.sum_insert (by decide),
+      Finset.sum_singleton, pow_one,
+      eqAsymTerm_at_one hζ0 (hd1.symm ▸ hd),
+      eqAsymTerm_at_one (pow_ne_zero 2 hζ0) (hd2.symm ▸ hd), hd1, hd2, hrel]
+    have hsum : -2 * ζ + -2 * (ζ - 1) = 2 * d := by dsimp [d]; ring
+    rw [← add_div, hsum, pow_succ', ← div_div, mul_div_cancel_right₀ _ hd, hd_sq]
+    norm_num
+  simpa only [Nat.cast_ofNat, hval] using
+    homogeneousLensSpace5D_abel_limit (m := 3) (by omega) hnorm hζ3 hζ3 hprimitive
+
 end EverythingIsALie.Lie
