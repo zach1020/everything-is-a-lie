@@ -83,6 +83,8 @@ import EverythingIsALie.Bridge.LatticeSUND4StrongCoupling
 import EverythingIsALie.Bridge.LatticeSUND4TransferGap
 import EverythingIsALie.Bridge.LatticeZ2TemporalTransfer
 import EverythingIsALie.Bridge.LatticeSU2TemporalTransfer
+import EverythingIsALie.Bridge.LatticeSU2BesselCoefficients
+import EverythingIsALie.Bridge.LatticeSU2CharacterExpansion
 import EverythingIsALie.Bridge.LatticeZ2SpatialCouplingGap
 import EverythingIsALie.Bridge.PolymerClusterExpansion
 import EverythingIsALie.Foundations.Parameter
